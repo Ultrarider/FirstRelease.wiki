@@ -1,7 +1,7 @@
 ##Welcome to the FirstRelease wiki!
 
-*Helloworld
+* Helloworld
 
-*League of Legends
+* League of Legends
 
-+Teemo
++ Teemo
